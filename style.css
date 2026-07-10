@@ -24,26 +24,26 @@ html {
   --accent-lime: #D1DC97;
   --accent-red: #E9A9B3;
 
-  --gradient-border: #77C0AF 0%, #D1DC97 14.84%, #E9A9B3 32.15%, #D586E0 65.79%, #91A1FA 84.58%;
-  --gradient-background: #D586E0 0%, #91A1FA 98.93%;
-  --gradient-content: #C7C9CC 0%, #3D3D3D 100%;
+  --gradient-border: linear-gradient(90deg, #77C0AF 0%, #D1DC97 14.84%, #E9A9B3 32.15%, #D586E0 65.79%, #91A1FA 84.58%);
+  --gradient-background: linear-gradient(90deg, #D586E0 0%, #91A1FA 98.93%);
+  --gradient-content: linear-gradient(90deg, #C7C9CC 0%, #3D3D3D 100%);
 
   /* FONTES */
 
   --Sora: 'Sora', sans-serif;  
-  --display-large: 800 uppercase 72px/130% var(--Sora);
-  --display-medium: 800 uppercase 40px/130% var(--Sora);
-  --display-small: 700 uppercase 32px/130% var(--Sora);
+  --display-large: 800 72px/130% var(--Sora);
+  --display-medium: 800 40px/130% var(--Sora);
+  --display-small: 700 32px/130% var(--Sora);
   
   --Roboto-mono: 'Roboto Mono', monospace;
-  --overline: 700 uppercase 16px/150% var(--Roboto-mono);
+  --overline: 700 16px/150% var(--Roboto-mono);
 
   --Roboto-flex: 'Roboto Flex', sans-serif;
-  --paragraph-large: 500 default 16px/150% var(--Roboto-flex);
-  --paragraph-medium: 500 default 14px/150% var(--Roboto-flex);
-  --paragraph-small: 500 default 12px/150% var(--Roboto-flex);
-  --label-medium: 700 default 20px/150% var(--Roboto-flex);
-  --label-small: 700 default 16px/150% var(--Roboto-flex);
+  --paragraph-large: 500 16px/150% var(--Roboto-flex);
+  --paragraph-medium: 500 14px/150% var(--Roboto-flex);
+  --paragraph-small: 500 12px/150% var(--Roboto-flex);
+  --label-medium: 700 20px/150% var(--Roboto-flex);
+  --label-small: 700 16px/150% var(--Roboto-flex);
   
 }
 
