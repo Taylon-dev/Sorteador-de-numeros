@@ -39,16 +39,35 @@ html {
   --overline: 700 16px/150% var(--Roboto-mono);
 
   --Roboto-flex: 'Roboto Flex', sans-serif;
-  --paragraph-large: 500 16px/150% var(--Roboto-flex);
-  --paragraph-medium: 500 14px/150% var(--Roboto-flex);
-  --paragraph-small: 500 12px/150% var(--Roboto-flex);
-  --label-medium: 700 20px/150% var(--Roboto-flex);
-  --label-small: 700 16px/150% var(--Roboto-flex);
+  --paragraph-large: 500 1rem/150% var(--Roboto-flex);
+  --paragraph-medium: 500 0.875rem/150% var(--Roboto-flex);
+  --paragraph-small: 500 0.75rem/150% var(--Roboto-flex);
+  --label-medium: 700 1.25rem/150% var(--Roboto-flex);
+  --label-small: 700 1rem/150% var(--Roboto-flex);
+  --label-large: 700 1.25rem/150% var(--Roboto-flex);
   
 }
 
 body {
   background-color: var(--background-secondary);
   margin: auto;
+}
+
+input {
+  all: unset;
+  box-sizing: border-box;
+}
+
+/* Chrome, Edge, Safari e Opera */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
 }
 
