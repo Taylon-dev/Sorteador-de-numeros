@@ -114,9 +114,11 @@
     & .content-form {
       margin-top: 2.125rem;
       width: 30.125rem;
+      border: 1px solid red;
+      
 
       & .form {
-        border: 1px solid red;
+        
         width: 30.125rem;
         height: 21.5rem;
         display: flex;
@@ -360,5 +362,7 @@
 .number-of {
   text-align: center;
 }
+
+
 
 
